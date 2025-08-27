@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">Chess Game</h1>
+
+        <div class="game-layout">
+            <!-- White Player Captured Pieces (Left Side) -->
+            <div class="captured-sidebar left-sidebar">
+                <div class="player-info">
+                    <h3>White Player</h3>
+                    <div class="captured-pieces white-captured" id="white-captured"></div>
+                </div>
+            </div>
+
+            <!-- Chess Board (Center) -->
+            <div class="chess-board-container">
+                <div class="chess-board" id="chess-board"></div>
+                <div class="game-status">
+                    <div class="current-turn" id="current-turn">White's turn</div>
+                    <button class="reset-btn" id="reset-btn">New Game</button>
+                </div>
+            </div>
+
+            <!-- Black Player Captured Pieces (Right Side) -->
+            <div class="captured-sidebar right-sidebar">
+                <div class="player-info">
+                    <h3>Black Player</h3>
+                    <div class="captured-pieces black-captured" id="black-captured"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
